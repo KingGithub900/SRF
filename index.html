@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المصنع السعودي للصخور</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+  font-family:'Cairo', sans-serif; line-height:1.4; color:#333;direction: rtl;
+  scroll-behavior: smooth;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+a {text-decoration:none; color:inherit;}
+img {max-width:100%; display:block;}
+
+/* Header */
+header {background:#005f73; color:#fff; padding:15px 0; position:sticky; top:0; z-index:1000;}
+header .container {display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:0 auto; padding:0 20px;}
+header nav a {margin-left:15px; font-weight:bold; font-size:clamp(0.8rem,1vw,1.2rem); transition:color 0.3s;}
+header nav a:hover {color:#ffd166;}
+
+/* Hero Section */
+/* .hero {background:url('https://images.unsplash.com/photo-1612831455540-fb7e3b57c574?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover; height:90vh; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; position:relative;} */
+.hero {background:url('./images.png') no-repeat center ;
+background-size: contain; height:90vh; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; position:relative;margin-top: 5px;}
+.hero::after {content:''; position:absolute; top:0; left:0; width:100%; height:100%; background-color:rgba(0,0,0,0.5);}
+.hero-content {position:relative; z-index:1;}
+.hero h1 {font-size:clamp(1.5rem,5vw,3rem); margin-bottom:10px;}
+.hero p {font-size:clamp(0.8rem,2.5vw,1.2rem);}
+.hero img {margin-top:15px; border-radius:10px; max-width:90%; box-shadow:0 10px 20px rgba(0,0,0,0.5);}
+
+/* Sections */
+section {padding:40px 15px; max-width:1200px; margin:0 auto;}
+section h2 {text-align:center; margin-bottom:30px; color:#005f73; font-size:clamp(1.2rem,4vw,2rem);}
+
+/* صور وتفاصيل */
+.gallery {display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:15px;}
+
+/* مميزات */
+.features {display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:15px;}
+.feature-box {background:#e0fbfc; padding:15px; border-radius:10px; text-align:center; transition:transform 0.3s, box-shadow 0.3s;}
+.feature-box h3 {font-size:clamp(1rem,2.5vw,1.3rem); margin-bottom:8px;}
+.feature-box p {font-size:clamp(0.7rem,2vw,1rem);}
+.feature-box:hover {transform:translateY(-5px); box-shadow:0 8px 15px rgba(0,0,0,0.2);}
+
+/* تواصل معنا */
+.contact-form ,#social_media{max-width:500px; margin:0 auto;}
+#social_media { padding: 20px 0;}
+#social_media a { margin-left: 10px;}
+.contact-form input, .contact-form textarea {width:100%; padding:12px; margin-bottom:12px; border:1px solid #ccc; border-radius:8px; font-size:clamp(0.7rem,2vw,1rem);}
+.contact-form button {background:#005f73; color:#fff; padding:12px 20px; border:none; border-radius:8px; cursor:pointer; font-size:clamp(0.8rem,2vw,1rem); transition:background 0.3s;}
+.contact-form button:hover {background:#0a9396;}
+
+
+/* Footer */
+footer {background:#005f73; color:#fff; text-align:center; padding:15px 0; font-size:clamp(0.7rem,1.5vw,0.9rem);}
+
+.facebook { color: #3b5998; }
+.twitter { color: #1da1f2; }
+.instagram { color: #ea4335; }
+
+/* Map */
+.map-container {position:relative; padding-bottom:56.25%; height:0; overflow:hidden;}
+.map-container iframe {position:absolute; top:0; left:0; width:100%; height:100%; border:0;}
+
+/* Small Screens - h5 style very small */
+@media(max-width:830px){
+    header h1 ,header nav a {font-size:0.5rem;}
+}
+@media(max-width:480px){
+    header nav a {font-size:0.3rem;}
+    header h1 {
+      font-size: .4rem;
+    }
+    .hero h1 {font-size:1rem;}  /* h5 size */
+    .hero p {font-size:0.7rem;}
+    section h2 {font-size:0.9rem;}
+    .feature-box h3 {font-size:0.8rem;}
+    .feature-box p {font-size:0.7rem;}
+    .contact-form input, .contact-form textarea, .contact-form button {font-size:0.7rem;}
+    footer {font-size:0.6rem;}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<h1>المصنع السعودي للصخور</h1>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#gallery">صور وتفاصيل</a>
+<a href="#features">مميزات</a>
+<a href="#contact">تواصل معنا</a>
+<a href="#location">موقعنا</a>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>مرحبا بكم في المصنع السعودي للصخور</h1>
+<p>أعلى جودة للصخور والمواد الطبيعية مع خدمة موثوقة واحترافية</p>
+<!-- <img src="./IMG_2.png" alt="صورة رئيسية للمصنع"> -->
+</div>
+</section>
+
+<section id="gallery">
+  <h2>صور وتفاصيل المصنع</h2>
+  <div class="gallery">
+    <div>
+      <img src="./img1.png" alt="صورة مصنع 1">
+      حجر طبيعي من مصادر أصلية
+    </div>
+    <div>
+      <img src="./img2.png" alt="صورة مصنع 2">
+      تركيز على جودة عالية
+    </div>
+    <div>
+      <img src="./img3.png" alt="صورة مصنع 3">
+      موقع استراتيجي في الرياض
+    </div>
+    <div>
+      <img src="./img4.png" alt="صورة مصنع 4">
+      تنويع أشكال المنتجات
+    </div>
+    <div>
+      <img src="./img5.png" alt="صورة مصنع 5">
+      تاريخ واضح ومكان استراتيجي
+    </div>
+    <div>
+      <img src="./img6.png" alt="صورة مصنع 6">
+      التزام بالتكلفة المعقولة
+    </div>
+
+  </div>
+</section>
+
+<section id="features">
+<h2>مميزات المصنع</h2>
+<div class="features">
+<div class="feature-box">
+<h3>جودة عالية</h3>
+<p>أفضل أنواع الصخور بأعلى معايير الجودة.</p>
+</div>
+<div class="feature-box">
+<h3>تسليم سريع</h3>
+<p>وصول الطلبات في الوقت المحدد دون تأخير.</p>
+</div>
+<div class="feature-box">
+<h3>دعم متواصل</h3>
+<p>فريق الدعم متواجد على مدار الساعة.</p>
+</div>
+<div class="feature-box">
+<h3>أسعار تنافسية</h3>
+<p>أفضل الأسعار في السوق مع الحفاظ على الجودة.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+  <h2>تواصل معنا</h2>
+  <div id="social_media">
+    <a href="https://www.facebook.com/people/%D8%A7%D9%84%D9%85%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%84%D9%84%D8%B5%D8%AE%D9%88%D8%B1/100092481970076/#" target="_blank" class="facebook">
+      <i class="bi bi-facebook"></i>
+    </a>
+    <a href="https://x.com/saudistone?lang=ar" target="_blank" class="twitter">
+      <i class="bi bi-twitter"></i>
+    </a>
+    <a href="https://www.instagram.com/saudi_stone/?hl=ar" target="_blank" class="instagram">
+      <i class="bi bi-instagram"></i>
+    </a>
+  </div>
+  <form class="contact-form">
+    <input type="text" placeholder="الاسم" required>
+    <input type="email" placeholder="البريد الإلكتروني" required>
+    <textarea rows="5" placeholder="رسالتك" required></textarea>
+    <button type="submit">إرسال</button>
+  </form>
+</section>
+
+<section id="location">
+  <h2>موقعنا على الخريطة</h2>
+  <div class="map-container">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.310380767634!2d46.25644662585037!3d25.091352635981963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2ead031e431757%3A0xad92ab477e164331!2z2KfZhNmF2LXZhti5INin2YTYs9i52YjYr9mKINmE2YTYtdiu2YjYsSDYrdis2LEg2KfZhNix2YrYp9i2!5e0!3m2!1sar!2ssa!4v1756491820451!5m2!1sar!2ssa" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<footer>
+  <p>جميع الحقوق محفوظة &copy; 2025 المصنع السعودي للصخور</p>
+</footer>
+
+</body>
+</html>
